@@ -68,6 +68,6 @@
         "stylelint-prettier": "~3.0.0",
         "stylelint-scss": "~6.1.0",
         "typescript": "5.3.3",
-        "webpack": "~5.94.0"
+        "webpack": "~5.105.4"
     }
 }

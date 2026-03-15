@@ -75,7 +75,7 @@
         "qunit": "~2.21.0",
         "qunit-dom": "~2.0.0",
         "typescript": "5.3.3",
-        "webpack": "~5.94.0"
+        "webpack": "~5.105.4"
     },
     "engines": {
         "node": ">= 18"
